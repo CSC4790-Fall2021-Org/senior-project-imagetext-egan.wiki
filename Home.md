@@ -60,14 +60,14 @@ Currently, OpenCV remains my biggest blocker. It can be pretty confusing and mat
 
 Went home yesterday and forgot to do the report so it's a day late. 
 
-## What I did this week
+### What I did this week
 
 This week I did not make much progress on my project. Between midterms and preparing for the break, I ended up with less time to work on my project than I thought I would. I have done more research into using OpenCV regarding blurring parts of an image. I am hoping that I can make use of the facial detection already being used in my project in order to quickly implement blurring the face. On top of this, it looks like there has already been working done regarding foreground/background detection within OpenCV. I think that I may be able to build on top of this work and allow the image to blur backgrounds. As the repo shows, I did not make any commits to the code this week because I did not find the time to actually implement these solutions into my project. Hopefully, the research I did this week will allow me to quickly implement these features into the code in the coming weeks. 
 
-## What I will do next week
+### What I will do next week
 
 Now that I have finished my midterms and have the break this week, I hope that I will have more time to implement these features into my code and make up for the time that I lost last week. During the break week, I hope that I can implement background blurring which I spent the last week looking into. Since there will be no update next Friday, I hope in two weeks that I will be able to iron out any issues I find with the background blurring and implement some more cropping features. I can currently crop a face from an image, but I think that more complicated cropping might be difficult to implement. In the week before the next sprint review, I will likely try to implement some of these more complicated cropping features but there is still a lot of uncertainly around how much of that I will be able to do. 
 
-## Blockers I am facing
+### Blockers I am facing
 
 Now that midterms are over, I hope that I have fewer blockers this week than last week. Now that I am back home, however, there are more distractions that might keep me from doing my work. From a technical point of view, OpenCV still remains a blocker because I am trying to learn the technology and implement features with it at the same time. As a result, coding throughout this sprint has been like walking in the dark, where I cannot exactly tell how if I am making good progress or if I am about to hit some wall. So far, I have been able to work with OpenCV well enough, but I could always run into some issue with no clear solution, at which point I may start making very little progress. For that reason, the uncertainly around this technology remains a blocker for my development. 
