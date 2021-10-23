@@ -71,3 +71,17 @@ Now that I have finished my midterms and have the break this week, I hope that I
 ### Blockers I am facing
 
 Now that midterms are over, I hope that I have fewer blockers this week than last week. Now that I am back home, however, there are more distractions that might keep me from doing my work. From a technical point of view, OpenCV still remains a blocker because I am trying to learn the technology and implement features with it at the same time. As a result, coding throughout this sprint has been like walking in the dark, where I cannot exactly tell how if I am making good progress or if I am about to hit some wall. So far, I have been able to work with OpenCV well enough, but I could always run into some issue with no clear solution, at which point I may start making very little progress. For that reason, the uncertainly around this technology remains a blocker for my development. 
+
+##10.22.2021
+
+### What I did this week
+
+Over the past two weeks, I have been mainly working on implementing more of OpenCV's features into my program. In the previous weeks, I had managed to implement face cropping into the program, and so over the past two weeks, I worked on face blurring. Primarily, I had worked on blurring faces out of images and blurring around faces in images. In order to achieve this, I use two different techniques. One technique is called a haar cascade. This implementation is very fast but is not extremely accurate at identifying faces. It can often produce many false positives if given an image that is not in ideal circumstances. The other implementation uses a library called "dlib", which has an SVM implementation of facial recognition. This implementation is definitely slower, but it is more accurate and can be used to identify "facial landmarks", which can identify key parts of a face like a jawline, eyes, and nose. In order to blur a face I simply blur the area identified as a face by either dlib or the haar cascade (different functions use different implementations). When blurring around a face, I use dlib to identify facial landmarks and then I use canny edge detection to try to separate the head from the background. 
+
+### What I will do next week
+
+Next week, I plan on moving where this program is hosted. Currently, it runs as a terminal application. This week, I want to start moving it onto a web server using the Flask library in Python. I have used Flask before to create web servers so I do not think that getting a Flask server up and running will be a challenge. I presume that I will spend most of the next week trying to figure out how to best integrate my project into a Flask server. While I can run everything inside of a single Python program, I want to make sure that the server can handle at least a little bit of traffic and that the image processing will not cause the server to slow down a lot. 
+
+### Blockers I am facing
+
+The biggest blocker that I will be facing will certainly come from implementing the Flask server and the image processing program in a way that ensures both will not be blocked by the other. I am somewhat concerned that while an image is being processed, the server will slow down a lot or will be unresponsive. This week, I need to look into ways to address this issue so that the server can run even if there are multiple users at the same time. I think I may look into multiprocessing to address this because running everything on a single thread would probably not work as well as implementing two separate processes that are able to communicate with each other. 
