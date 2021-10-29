@@ -72,7 +72,7 @@ Now that I have finished my midterms and have the break this week, I hope that I
 
 Now that midterms are over, I hope that I have fewer blockers this week than last week. Now that I am back home, however, there are more distractions that might keep me from doing my work. From a technical point of view, OpenCV still remains a blocker because I am trying to learn the technology and implement features with it at the same time. As a result, coding throughout this sprint has been like walking in the dark, where I cannot exactly tell how if I am making good progress or if I am about to hit some wall. So far, I have been able to work with OpenCV well enough, but I could always run into some issue with no clear solution, at which point I may start making very little progress. For that reason, the uncertainly around this technology remains a blocker for my development. 
 
-##10.22.2021
+## 10.22.2021
 
 ### What I did this week
 
@@ -85,3 +85,17 @@ Next week, I plan on moving where this program is hosted. Currently, it runs as 
 ### Blockers I am facing
 
 The biggest blocker that I will be facing will certainly come from implementing the Flask server and the image processing program in a way that ensures both will not be blocked by the other. I am somewhat concerned that while an image is being processed, the server will slow down a lot or will be unresponsive. This week, I need to look into ways to address this issue so that the server can run even if there are multiple users at the same time. I think I may look into multiprocessing to address this because running everything on a single thread would probably not work as well as implementing two separate processes that are able to communicate with each other. 
+
+## 10.29.2021
+
+### What I did this week
+
+This was a pretty slow week for the project, I did not get that much done except for setting up the basic Flask server. Right now, the program will load up the Flask server and load in the text processing file (previously the "main" file) to show that these two programs work together. I have also done some work looking into how I will try to make this site somewhat scalable in terms of users. This is still my biggest challenge because the server is running on top of what is already a large program. Another issue that I had not considered last week was how to treat individual users. Since the program has been geared towards one user, I have not thought about how to design the project with respect to multiple users. For example, I currently have no way of separating out the undo features. So if a user undoes something, it might return an image that another user was working with. I think that I will have to start looking into turning some of my files into classes so that I can work with multiple instances of these classes. Having a separate class for each user might solve this issue. Currently, I rely on calling functions rather than using classes. While this has helped me develop more quickly, pivoting to classes seems like it might help going forward. 
+
+### What I will do next week
+
+Next week I am going to try to integrate Flask with the rest of the program. This will require a slight rewrite of some of the code because input will now be given through a browser rather than a terminal, but I do not expect this part to be very difficult. Making the program run efficiently will probably be a much larger task. At some points, I want to separate out each user and have the program handle inputs separately, but I do not want everything to be completely separate. The biggest example of this is the NLP library. I do not want to have N instances of this library for every user. I want to instead have 1 NLP library that parses every command and returns the parsed command back to the individual handlers for each user. Some of the image editing functions also only need one image because they simply take in and return data with no potential side effects or issues that come from handling multiple different users. Finally, I want to also look into multiprocessing in Python to see if I can get some performance increases from that. Having multiple processes will probably help the program to scale a bit better. 
+
+### Blockers I am facing
+
+The biggest blockers I am facing are the ones surrounding how to split the program up to handle multiple users. I am kind of stuck right now because the program has so far been designed to be used by just one user. I think I will spend a great deal of time next week dealing with finding the best way to separate out this program so that it can scale with multiple users and not immediately crash. I think that the biggest challenge will be separating the NLP library from the rest of the text processing file, as when I made this part of the program I did not expect to separate them into two different things. 
