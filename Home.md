@@ -99,3 +99,13 @@ Next week I am going to try to integrate Flask with the rest of the program. Thi
 ### Blockers I am facing
 
 The biggest blockers I am facing are the ones surrounding how to split the program up to handle multiple users. I am kind of stuck right now because the program has so far been designed to be used by just one user. I think I will spend a great deal of time next week dealing with finding the best way to separate out this program so that it can scale with multiple users and not immediately crash. I think that the biggest challenge will be separating the NLP library from the rest of the text processing file, as when I made this part of the program I did not expect to separate them into two different things. 
+
+## 11.5.2021
+
+### What I did this week
+
+This week I made a lot of progress on the website, but I also ended up hitting a lot of roadblocks that I did not realize I would come across. Initially, I thought that it would be pretty simple to take a PIL image and display it directly in the browser using Flask. When I started looking into it, however, I realized that the ways to do this are not so simple. It is even more difficult to do this because I am not just trying to send the file to a user, I am trying to update an image that is part of a larger webpage. It took me a few days to look into how to do this, but I soon found that I could encode the PIL image into a string, pass that string to the HTML using Flask, and then the HTML image tag can decode that string back into a picture. With large files, these strings can get quite large but I think I will stick with this solution because it provides a simple way to interface with the larger project in a way that is not to disruptive to the rest of the project. After doing this, I added functionality for the user to upload their own image. At first I wanted to use tempfiles to do this so they would automatically delete themselves when the program ended, but this was pretty complicated so I ended up just storing them as their own permanent files in the same place where I hold all of the other pictures that the program works with. Finally, I added a bootstrap theme to my website just to make it look somewhat decent. Web design is not really a priority for me in this project, but adding a bootstrap theme is a pretty simple way to make a website that is somewhat nice to look at, as opposed to having just pure HTML thrown together on a website that looks like its from the 1990's. 
+
+### What I will do next week
+
+### Blockers I am facing
