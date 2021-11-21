@@ -128,3 +128,17 @@ At this point, the last thing I want to implement before I would say I have a re
 ### Blockers I am facing
 
 As I mentioned, the main blocker I am facing is how to split this program into multiple processes. I tried to use multiprocessing to do this, but it did not work and it appeared to be reloading in all of the libraries whenever a new process starts. This is a problem because some of the libraries - specifically SpaCy - are very large and take time to load in. I don't need to reload in most libraries because I really only need to image editing operations themselves to be handled separately. The rest of the program runs reasonably fast. I need to find some way to spin up another process that does not try to load all of the libraries. If I cannot get multiprocessing to work, I will need to look into some other solutions. There is one promising-looking library called Celery that works with Flask, but I'm not sure it will work with what I specifically need or not. Other than that I might want to look into if when the program runs, it can run as two separate Python processes. Even having just two processes running would be fine. The image processing would take a while if the site had multiple users, but the site would at least be able to serve all of those users and let them know that the processing is running. I'm not really sure if there is a way to implement that solution, however. I assume that over the next week I will need to do more research and maybe just play around with the multiprocessing module from Python because it seems like the most straightforward and most promising solution right now, as long as I can get it to work the way I need it to. 
+
+## 11.19.2021
+
+### What I did this week
+
+To be honest, this week was pretty slow in terms of project development because I have a lot of other work due as well. For this reason, I spent the week mostly researching this last problem I want to address of how to split the program into multiple processes. Trying to split up the project has so far been pretty unsuccessful, as I still cannot find out how to split the program up without having it load in a lot of parts of the program multiple times. As I mentioned last week, the biggest problem is that it loads in the spaCy library multiple times, but this library is so large it slows the program down considerably.
+
+### What I will do next week
+
+Next week we have a small break so hopefully, I will have more time to actually do some more productive work on the project. I will keep researching how to address splitting up the project. There is not really much else that I want to accomplish with this project before the end of the semester, so I will have the time to keep trying solutions to this problem. If I still cannot find ways to get multiprocessing to work, then I will try to turn to other solutions, such as Celery which I mentioned last week. 
+
+### Blockers I am facing
+
+I am facing the same blockers that I have been facing. Even though the program is logically split into multiple parts that should be isolated from each other, upon execution this is not the case. Instead, the program insists on loading in multiple instances of the imported libraries which I really cannot have. On top of this, I am facing blockers from my other school commitments. I have more due in other classes than I have previously in the semester and that limits how much time each week I can focus on my senior project.  
