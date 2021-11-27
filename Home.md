@@ -142,3 +142,17 @@ Next week we have a small break so hopefully, I will have more time to actually 
 ### Blockers I am facing
 
 I am facing the same blockers that I have been facing. Even though the program is logically split into multiple parts that should be isolated from each other, upon execution this is not the case. Instead, the program insists on loading in multiple instances of the imported libraries which I really cannot have. On top of this, I am facing blockers from my other school commitments. I have more due in other classes than I have previously in the semester and that limits how much time each week I can focus on my senior project.  
+
+## 11.2020
+
+### What I did this week
+
+This week had some ups and downs. I have spent the last couple of weeks looking for ways to separate out my project and make it run faster. The bad part of this is that at this point it looks like I will not have that functionality built out by the time I have to give the final presentation for the project. The good news, however, is that Flask is flexible enough that this is not as big an issue as I initially thought. I did testing this week where I spun up the Flask server and connected to it from multiple devices. I then intentionally sent multiple commands to the server at the same time to see what would happen. To my pleasant surprise, the server handled all of the requests without breaking. It seems that there is some built-in functionality to Flask that allows for handling requests while another code is executing. Furthermore, my code is not bothered when it needs to handle multiple images concurrently. This is really good news because it means that I can allow multiple connections to the site without worrying about server errors. Unfortunately, however, this is still all running as a single process. That means the program will inevitably slow to a crawl if it needs to handle requests from numerous different machines. While it might not break, it will certainly run very slowly should 20 computers connect to it at the same time. While there are certainly ways to speed things up, at this point I doubt that I will be able to implement anything before the project needs to be presented, so I might just settle with how things work currently.
+
+### What I will do next week 
+
+Next week, I might do a little research into how to speed up my program, but my focus will primarily be on ironing out bugs that I spot in the program before I give my final presentation. Considering the time I have left to work on this program, I think my time might be better spent working on fixing those small issues that might come up rather than trying to extend more functionality to the program. I am already quite happy with what I have to present anyway, so I am not extremely concerned with adding more to it. I would rather make sure that the program I have runs smoothly. 
+
+### Blockers I am facing
+
+The deadline for this project is a significant blocker. On top of working on the code of this project, I need to get all of my materials ready for the final presentations as well. Combining that with other classes, I am stretched pretty thin time-wise and as a result have not had as much time to work on the program itself. As I mentioned, I think the best way to address this blocker is to pivot towards looking for small improvements I can make as it might end up being a better use of my time at this point. 
