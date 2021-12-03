@@ -156,3 +156,13 @@ Next week, I might do a little research into how to speed up my program, but my 
 ### Blockers I am facing
 
 The deadline for this project is a significant blocker. On top of working on the code of this project, I need to get all of my materials ready for the final presentations as well. Combining that with other classes, I am stretched pretty thin time-wise and as a result have not had as much time to work on the program itself. As I mentioned, I think the best way to address this blocker is to pivot towards looking for small improvements I can make as it might end up being a better use of my time at this point. 
+
+## 12.3.2021
+
+### What I did this week
+
+This week, I worked mostly on getting prepared for the final presentations. I cleaned up the code a little bit and pushed some code to address a few small problems that I found when working on demos for the final presentation. 
+
+### What I will do next week
+
+Nothing, I'm done with the project. But going forward I might try to add more to the project, specifically I think that I would like to make the text processing more verbose. I used a lot of built-in functionality for the sake of time during the project, but the program would be much cooler if I could expand that functionality with some more custom features. 
